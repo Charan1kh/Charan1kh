@@ -8,7 +8,7 @@
 
 Here are some ideas to get you started:
 -->
-- 💼 Operation Associate at EthosLife.
+- 💼 Sr. Operation Associate at Ethos Life.
 - 🎓 Education: NMIT(MBA)'23 | RRIT(CSE)'21
 - 🔗 Leetcode: https://leetcode.com/u/charan1kh/
 - 🔗 HackerRank: https://www.hackerrank.com/profile/charan1kh
