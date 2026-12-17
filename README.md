@@ -17,11 +17,9 @@
 <div align="center">
   <a href="" target="_blank"><img src="https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff" alt="NumPy"></a>
   <a href="" target="_blank"><img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff" alt="Pandas"></a>
-  
-  
   <a href="" target="_blank"><img src="https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white" alt="Postgres"></a>
   <a href="" target="_blank"><img src="https://img.shields.io/badge/Ollama-fff?logo=ollama&logoColor=000" alt="Ollama"></a>
-    <a href="" target="_blank"><img src="https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff" alt="Notion"></a>
+  <a href="" target="_blank"><img src="https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff" alt="Notion"></a>
   <a href="" target="_blank"><img src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff" alt="Jira"></a>
 
   
