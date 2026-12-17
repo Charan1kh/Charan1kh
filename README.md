@@ -21,9 +21,9 @@
   
   <a href="" target="_blank"><img src="https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white" alt="Postgres"></a>
   <a href="" target="_blank"><img src="https://img.shields.io/badge/Ollama-fff?logo=ollama&logoColor=000" alt="Ollama"></a>
-  <a href="" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0078d7.svg?logo=visualstudiocode&logoColor=white" alt="VS Code"></a>
+    <a href="" target="_blank"><img src="https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff" alt="Notion"></a>
   <a href="" target="_blank"><img src="https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=fff" alt="Jira"></a>
-  <a href="" target="_blank"><img src="https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff" alt="Notion"></a>
+
   
 
 
