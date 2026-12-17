@@ -1,7 +1,4 @@
 
-
-
--->
 - 💼 Sr. Operation Associate at Ethos Life.
 - 🎓 Education: NMIT(MBA)'23 | RRIT(CSE)'21
 - 🔗 Leetcode: https://leetcode.com/u/charan1kh/
@@ -15,7 +12,9 @@
   <a href="" target="_blank"><img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel"></a>
   <a href="" target="_blank"><img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"></a>
   <a href="" target="_blank"><img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=Power%20BI&logoColor=white" alt="PowerBI" ></a>
+ </div>
 ---
+<div align="center">
   <a href="" target="_blank"><img src="https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff" alt="NumPy"></a>
   <a href="" target="_blank"><img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff" alt="Pandas"></a>
   
@@ -27,7 +26,7 @@
   <a href="" target="_blank"><img src="https://img.shields.io/badge/Notion-000?logo=notion&logoColor=fff" alt="Notion"></a>
   
 
-</div>
+
 </div>
 
 
