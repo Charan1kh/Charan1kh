@@ -15,7 +15,7 @@
  </div>
 
 <div align="center">
-  <a href="" target="_blank"><img src="https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white" alt="Jupyter Notebook"></a>
+  <a href="" target="_blank"><img src="https://img.shields.io/badge/Jupyter-F37626?logo=Jupyter&logoColor=white" alt="Jupyter Notebook"></a>
   <a href="" target="_blank"><img src="https://img.shields.io/badge/NumPy-4DABCF?logo=numpy&logoColor=fff" alt="NumPy"></a>
   <a href="" target="_blank"><img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=fff" alt="Pandas"></a>
   <a href="" target="_blank"><img src="https://img.shields.io/badge/PowerBI-F2C811?logo=Power%20BI&logoColor=white" alt="PowerBI" ></a>
