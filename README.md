@@ -1,6 +1,7 @@
 
 - 💼 Sr. Operation Associate at Ethos Life.
 - 🎓 Education: NMIT(MBA)'23 | RRIT(CSE)'21
+- ✔️ Interests: Data Analysis, Reporting, Automation, Machine Learning (LLM & NLP).
 - 🔗 Leetcode: https://leetcode.com/u/charan1kh/
 - 🔗 HackerRank: https://www.hackerrank.com/profile/charan1kh
 
